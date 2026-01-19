@@ -2,6 +2,7 @@
 Simple ETL Pipeline for Data Processing
 Author: Khaled Magdy
 Description: Extract, Transform, and Load pipeline for processing sales data
+Version 2
 """
 
 import json
